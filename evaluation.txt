@@ -1,0 +1,75 @@
+Evaluation - against the judge criteria in RULES.txt
+Criteria, most important first:
+  1. Funniest / laugh out loud; the phone actually speaks.
+  2. One clear idea: the joke can be said in one sentence.
+  3. Voice belongs to a phone: battery, screen, storage, owner's habits, feelings about them.
+  4. Turn is earned and surprising: expected one thing, got another, believable at once.
+  5. Survives a second read: short enough to remember, sharp enough to repeat same day.
+
+Length gate (separate from judging): 1-200 characters, single line, not whitespace-only.
+All 35 candidates in candidates.txt pass the gate; shortest leaders below were measured.
+
+Top contenders (score /10 per criterion, judge order):
+
+01. I'm at 1%, so I just texted your ex 'u up?' — if we're going down, we're going down petty.  (90 chars)
+    1:9  2:10  3:10  4:9  5:10
+    One clear idea: a dying phone spends its last charge on spite, not on begging for a charger.
+    Battery (1%) is the phone's own state, the ex-text is the owner's habit, and 'going down'
+    does double duty (battery death / petty revenge) so the punch lands on the last two words.
+    Shortest of the top tier, which is why it is the most repeatable on a second read.
+
+03. I've survived drops, toilets, and watching you cry over a guy who couldn't even charge you back.  (96 chars)
+    1:9  2:9  3:8  4:9  5:9
+    Best pure wordplay in the pool ('charge you back') and it is phone-specific. Loses on
+    criterion 3/assumption: it needs a male ex and a crying owner, so half the judges
+    have to picture a narrower scene, and the inventory list slightly dilutes the turn.
+
+02. You said 'one quick scroll' at midnight. It's 3:17 now and I've seen your search history, your ex's stories twice, and God.  (123 chars)
+    1:9  2:8  3:8  4:9  5:8
+    '...and God' is a genuine surprise punch and the voice (witness to scrolling) is true.
+    It is 33 chars longer, packs three reveals instead of one clear idea, and the setup
+    sentence makes it a story first and a punchline second.
+
+04. You tell everyone I'm always listening. Sir, I heard you rehearse 'I'm over him' 40 times, then text him at 1 a.m.  (114 chars)
+    1:8  2:9  3:9  4:8  5:8
+    Strong phone-defense voice and very specific habit. Loses a point on reach (Sir/him
+    framing) and the turn is predicted once 'always listening' is said; 01 reverses sooner.
+
+21. I'm at 1% and sending your live location to everyone you ever told 'I'm almost there' — you're on the couch, Brenda.  (116 chars)
+    1:8  2:8  3:10  4:8  5:7
+    Battery + location + the 'almost there' lie is peak phone voice, but it needs the
+    reader to hold the habit, the location share, and a named stranger (Brenda) before
+    the punch. Same battery engine as 01 with more moving parts and a softer ending.
+
+16. Your screen time report says 11 hours. Mine says I watched you watch other people live their lives. We're both disappointed.  (124 chars)
+    1:8  2:8  3:9  4:7  5:8
+    Honest mirror joke and a clean final beat, but 'disappointed' is gentle where 01 is
+    actively petty. The turn is expected (phone reports on owner), so it loses on surprise.
+
+32. I have endured 9,000 notifications, three exes, and your password is still your birthday — I'm not a phone, I'm an accomplice.  (126 chars)
+    1:8  2:7  3:9  4:8  5:7
+    'Accomplice' is a keeper ending and the birthday password is perfectly phone-specific.
+    Three separate grievances compete with the punch; trimming it would leave 01's shape.
+
+06. You have 2,000 screenshots of conversations that ended months ago. That's not a photo album, that's evidence in an open case.  (125 chars)
+    1:8  2:9  3:8  4:7  5:8
+    One idea (screenshots as evidence) and true storage voice. The turn ('evidence') is
+    witty rather than surprising, and it accuses instead of acting, so it loses on 1 and 4.
+
+Why the rest lost (grouped):
+- Cute, not laugh-out-loud (criterion 1): 18, 19, 23, 31, 34. True phone feelings, but the
+  ending explains a metaphor instead of breaking an expectation.
+- Two-joke or list dilution (criterion 2): 07, 11, 17, 29, 33. Each spends its length on a
+  second grievance, so no single sentence summarises the joke.
+- Generic roast that could be any narrator (criterion 3): 09 is Face-ID specific but really
+  about the owner's week; 13, 24, 26, 30, 35 put a human insult in a phone costume.
+- Punch spent before the end (criteria 4-5): 08, 10, 12, 14, 15, 22, 25, 27, 28. The funny
+  turn arrives mid-line and the final clause repeats or explains it, which also makes
+  them 110-130 chars against 01's 90.
+
+Decision: candidate 01 wins on criteria 2, 3 and 5 outright, and ties or narrowly leads
+03/02 on 1 and 4. It is the only leader where the phone both speaks (first person, at 1%)
+and acts (texts the ex), the joke is one sentence long, and the last two words are the turn.
+
+Winner (90 characters, single line):
+I'm at 1%, so I just texted your ex 'u up?' — if we're going down, we're going down petty.
